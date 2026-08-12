@@ -3,5 +3,23 @@ onboarding = false
 [theme]
 name = "one-dark"
 
+[theme.custom]
+panel_bg = "#1e2326"
+surface_dim = "#272e33"
+surface0 = "#2e383c"
+surface1 = "#374145"
+overlay0 = "#7a8478"
+overlay1 = "#9da9a0"
+text = "#d3c6aa"
+subtext0 = "#859289"
+accent = "#a7c080"
+green = "#a7c080"
+yellow = "#dbbc7f"
+red = "#e67e80"
+blue = "#7fbbb3"
+teal = "#83c092"
+mauve = "#d699b6"
+peach = "#e69875"
+
 [keys]
 prefix = "ctrl+a"
