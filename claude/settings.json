@@ -2,7 +2,7 @@
   "model": "opus[1m]",
   "effortLevel": "high",
   "tui": "fullscreen",
-  "theme": "dark",
+  "theme": "custom:everforest-dark",
   "skipAutoPermissionPrompt": true,
   "statusLine": {
     "type": "command",
