@@ -1,26 +1,4 @@
 {
-  "model": "claude-fable-5-1[1m]",
-  "effortLevel": "high",
-  "tui": "fullscreen",
-  "theme": "custom:everforest-dark",
-  "skipAutoPermissionPrompt": true,
-  "statusLine": {
-    "type": "command",
-    "command": "jq -r 'def seg($l;$v;$y;$r): if $v>=$y then $l else (if $v>=$r then \"\\u001b[33m\" else \"\\u001b[31m\" end)+$l+\"\\u001b[0m\" end; .context_window.remaining_percentage as $ctx | .rate_limits.five_hour.used_percentage as $fu | .rate_limits.seven_day.used_percentage as $wu | [(if $ctx != null then seg(\"context: \\($ctx|round)%\";$ctx;31;11) else empty end), (if $fu != null then (100-$fu) as $f | seg(\"5h: \\($f|round)%\";$f;31;11) else empty end), (if $wu != null then (100-$wu) as $w | seg(\"week: \\($w|round)%\";$w;31;11) else empty end)] | join(\" · \") | if . == \"\" then \"\" else \"◴ \" + . end'"
-  },
-  "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash ~/.claude/hooks/herdr-agent-state.sh session",
-            "timeout": 10
-          }
-        ]
-      }
-    ]
-  },
   "permissions": {
     "allow": [
       "Bash(access monolith ro)",
@@ -88,5 +66,38 @@
       "mcp__honeybadger__list_faults",
       "mcp__honeybadger__list_projects"
     ]
+  },
+  "model": "claude-fable-5-1[1m]",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/herdr-agent-state.sh session",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "jq -r 'def seg($l;$v;$y;$r): if $v>=$y then $l else (if $v>=$r then \"\\u001b[33m\" else \"\\u001b[31m\" end)+$l+\"\\u001b[0m\" end; .context_window.remaining_percentage as $ctx | .rate_limits.five_hour.used_percentage as $fu | .rate_limits.seven_day.used_percentage as $wu | [(if $ctx != null then seg(\"context: \\($ctx|round)%\";$ctx;31;11) else empty end), (if $fu != null then (100-$fu) as $f | seg(\"5h: \\($f|round)%\";$f;31;11) else empty end), (if $wu != null then (100-$wu) as $w | seg(\"week: \\($w|round)%\";$w;31;11) else empty end)] | join(\" · \") | if . == \"\" then \"\" else \"◴ \" + . end'"
+  },
+  "extraKnownMarketplaces": {
+    "simple-english": {
+      "source": {
+        "source": "github",
+        "repo": "AminBlg/SimpleEnglish"
+      }
+    }
+  },
+  "effortLevel": "high",
+  "tui": "fullscreen",
+  "theme": "custom:everforest-dark",
+  "skipAutoPermissionPrompt": true,
+  "enabledPlugins": {
+    "simple-english@simple-english": true
   }
 }
