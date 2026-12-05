@@ -1,0 +1,2 @@
+[linux, macos]
+config -> ~/.config/ghostty/config

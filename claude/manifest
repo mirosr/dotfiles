@@ -1,0 +1,4 @@
+[linux, macos]
+CLAUDE.md -> ~/.claude/CLAUDE.md
+settings.json -> ~/.claude/settings.json
+themes/everforest-dark.json -> ~/.claude/themes/everforest-dark.json

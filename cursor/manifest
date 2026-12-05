@@ -1,0 +1,5 @@
+[linux]
+settings.json -> ~/.config/Cursor/User/settings.json
+
+[macos]
+settings.json -> ~/Library/Application Support/Cursor/User/settings.json

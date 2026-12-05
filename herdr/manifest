@@ -1,0 +1,2 @@
+[linux, macos]
+config.toml -> ~/.config/herdr/config.toml

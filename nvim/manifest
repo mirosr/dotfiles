@@ -1,0 +1,3 @@
+[linux, macos]
+init.lua -> ~/.config/nvim/init.lua
+lua/plugins.lua -> ~/.config/nvim/lua/plugins.lua
