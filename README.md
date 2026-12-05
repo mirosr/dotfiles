@@ -7,8 +7,8 @@ Personal configuration files for Linux and macOS. Each directory contains the co
 1. Clone the repository:
 
    ```sh
-   git clone git@github.com:mirosr/dotfiles.git ~/.config/dotfiles
-   cd ~/.config/dotfiles
+   git clone git@github.com:mirosr/dotfiles.git ~/.config/dotfiles && \
+     cd ~/.config/dotfiles
    ```
 
 2. Create the symbolic links for the current platform (replaces existing files and symlinks):
@@ -53,3 +53,5 @@ Tools with identical paths on both platforms can list both in one header:
 [linux, macos]
 gitconfig -> ~/.gitconfig
 ```
+
+If a platform is omitted from a tool's `manifest`, that tool is skipped on that platform—even when passed explicitly to `./link.sh <tool>` (which reports an error).
