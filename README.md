@@ -7,8 +7,8 @@ Personal configuration files for Linux and macOS. Each directory contains the co
 1. Clone the repository:
 
    ```sh
-   git clone git@github.com:mirosr/dotfiles.git ~/.config/dotfiles && \
-     cd ~/.config/dotfiles
+   git clone git@github.com:mirosr/dotfiles.git ~/.config/dotfiles &&
+   cd ~/.config/dotfiles
    ```
 
 2. Create the symbolic links for the current platform (replaces existing files and symlinks):
