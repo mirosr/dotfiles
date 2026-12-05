@@ -19,6 +19,8 @@ $status"""
 truncation_length = 5
 truncation_symbol = '.../'
 truncate_to_repo = false
+before_repo_root_style = 'dimmed cyan'
+repo_root_style = 'bold cyan'
 read_only = ' '
 
 [status]
