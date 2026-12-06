@@ -1,2 +1,2 @@
-[linux, macos]
+[linux]
 alacritty.toml -> ~/.config/alacritty/alacritty.toml
