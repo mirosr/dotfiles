@@ -57,6 +57,11 @@ case "$OSTYPE" in
   *)        os_type='UNKNOWN' ;;
 esac
 
+## Preserve working directory across new tabs (Ptyxis)
+if [[ $os_type == 'LINUX' && -f /etc/profile.d/vte-2.91.sh ]]; then
+  source /etc/profile.d/vte-2.91.sh
+fi
+
 ## Use modern completion system
 if [[ $os_type == 'OSX' ]]; then
   FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
