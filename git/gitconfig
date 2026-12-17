@@ -50,7 +50,7 @@
   mnf    = merge --no-ff
   pd     = push origin --delete
   pf     = push --force-with-lease
-  pu     = push -u origin HEAD
+  pu     = "!branch_name=$(git branch --show-current); git push -u origin HEAD:${branch_name#worktree/}"
   rsh    = reset --hard
   rss    = reset --soft
   rsq    = reset --quiet
