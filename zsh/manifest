@@ -1,3 +1,4 @@
 [linux, macos]
 zshrc -> ~/.zshrc
 zsh_aliases -> ~/.zsh_aliases
+zsh_functions -> ~/.zsh_functions
