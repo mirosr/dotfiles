@@ -10,7 +10,8 @@ alias la='ls -A'
 
 ## Commands
 alias rsync='rsync -avHPSAX'
-alias genpw='pwgen -s 15 1'
+alias genpw='pwgen -s 20 1'
+alias gendicepw='diceware -n 4'
 alias eh='vim + ~/.zsh_history'
 alias dust='dust -r'
 
