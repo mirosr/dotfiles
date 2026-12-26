@@ -8,13 +8,11 @@ alias l='ls -CF'
 alias ll='ls -alF'
 alias la='ls -A'
 
-alias big='dua -x -t 4'
-
 ## Commands
 alias rsync='rsync -avHPSAX'
 alias genpw='pwgen -s 15 1'
-alias largest='du -sh * | sort -rh | head -15'
 alias eh='vim + ~/.zsh_history'
+alias dust='dust -r'
 
 ## Vim
 alias vim='nvim'
